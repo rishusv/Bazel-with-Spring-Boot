@@ -1,0 +1,3 @@
+module(name = "spring_bazel_project")
+
+# Add Bazel module dependencies here if needed
